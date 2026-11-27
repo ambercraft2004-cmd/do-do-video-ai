@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html lang="my">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Do Do Video Ai</title>
+
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Noto+Sans+Myanmar:wght@400;500;600;700&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: #080910;
+  color: #f5f5f7;
+  font-family: Inter, "Noto Sans Myanmar", sans-serif;
+}
+
+header {
+  padding: 18px 6%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid #202130;
+}
+
+.logo {
+  font-size: 21px;
+  font-weight: 800;
+  color: #a78bfa;
+}
+
+.logo span {
+  color: white;
+}
+
+nav a {
+  text-decoration: none;
+  color: #aaaabb;
+  margin-left: 20px;
+  font-size: 14px;
+}
+
+.hero {
+  padding: 85px 20px 55px;
+  text-align: center;
+}
+
+.tag {
+  display: inline-block;
+  border: 1px solid #51417e;
+  background: #171326;
+  color: #c4b5fd;
+  padding: 8px 15px;
+  border-radius: 50px;
+  font-size: 13px;
+  margin-bottom: 22px;
+}
+
+h1 {
+  font-size: clamp(30px, 7vw, 58px);
+  line-height: 1.4;
+  font-weight: 800;
+  margin-bottom: 20px;
+}
+
+.gradient {
+  background: linear-gradient(90deg, #a78bfa, #60a5fa);
+  -webkit-background-clip: text;
+  color: transparent;
+}
+
+.hero p {
+  color: #a1a1b5;
+  line-height: 1.9;
+  max-width: 650px;
+  margin: auto;
+  font-size: 15px;
+}
+
+.container {
+  width: 90%;
+  max-width: 760px;
+  margin: auto;
+}
+
+.panel {
+  border: 1px solid #28283b;
+  background: #11121c;
+  border-radius: 20px;
+  padding: 24px;
+  box-shadow: 0 10px 40px #0005;
+}
+
+label {
+  display: block;
+  margin-bottom: 12px;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+input {
+  width: 100%;
+  background: #090a12;
+  border: 1px solid #333349;
+  color: white;
+  padding: 16px;
+  border-radius: 12px;
+  font-size: 14px;
+  outline: none;
+}
+
+input:focus {
+  border-color: #8b5cf6;
+}
+
+button {
+  border: none;
+  cursor: pointer;
+  font-weight: 700;
+  font-size: 15px;
+}
+
+.main-btn {
+  width: 100%;
+  margin-top: 15px;
+  padding: 16px;
+  border-radius: 12px;
+  color: white;
+  background: linear-gradient(90deg, #7c3aed, #4f46e5);
+}
+
+.main-btn:active {
+  opacity: 0.8;
+}
+
+.note {
+  color: #818196;
+  font-size: 12px;
+  line-height: 1.8;
+  margin-top: 15px;
+}
+
+.features {
+  padding: 65px 0;
+}
+
+.section-title {
+  text-align: center;
+  font-size: 28px;
+  margin-bottom: 30px;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 15px;
+}
+
+.feature {
+  padding: 22px;
+  border: 1px solid #252539;
+  border-radius: 16px;
+  background: #11121c;
+}
+
+.feature .icon {
+  font-size: 28px;
+  margin-bottom: 14px;
+}
+
+.feature h3 {
+  font-size: 16px;
+  margin-bottom: 10px;
+}
+
+.feature p {
+  font-size: 13px;
+  color: #9999ad;
+  line-height: 1.8;
+}
+
+footer {
+  border-top: 1px solid #222233;
+  padding: 28px 15px;
+  text-align: center;
+  color: #77778c;
+  font-size: 12px;
+}
+
+#message {
+  display: none;
+  background: #201733;
+  color: #d8c7ff;
+  border: 1px solid #59427f;
+  padding: 15px;
+  margin-top: 15px;
+  border-radius: 12px;
+  font-size: 13px;
+  line-height: 1.8;
+}
+
+@media (max-width: 500px) {
+  header {
+    padding: 16px 5%;
+  }
+
+  nav a {
+    margin-left: 10px;
+    font-size: 12px;
+  }
+
+  .hero {
+    padding-top: 60px;
+  }
+
+  .panel {
+    padding: 18px;
+  }
+
+  .grid {
+    grid-template-columns: 1fr;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="logo">Do Do <span>Video Ai</span></div>
+  <nav>
+    <a href="#features">Features</a>
+    <a href="#start">စတင်မယ်</a>
+  </nav>
+</header>
+
+<section class="hero">
+  <div class="tag">✨ AI VIDEO RECAP & BURMESE DUBBING</div>
+
+  <h1>
+    Video တွေကို<br>
+    <span class="gradient">မြန်မာလို နားလည်လိုက်ပါ</span>
+  </h1>
+
+  <p>
+    နိုင်ငံခြားဘာသာစကားနဲ့ ပြောထားတဲ့ Video တွေကို
+    မြန်မာလို Recap ပြန်လုပ်ပြီး မြန်မာအသံနဲ့
+    နားထောင်ကြည့်ရှုနိုင်ဖို့ ရည်ရွယ်ထားတဲ့ AI Platform။
+  </p>
+</section>
+
+<section class="container" id="start">
+  <div class="panel">
+    <label for="videoLink">🎬 Video Link ထည့်ပါ</label>
+
+    <input
+      type="url"
+      id="videoLink"
+      placeholder="YouTube Video Link ကို ဒီမှာထည့်ပါ..."
+    >
+
+    <button class="main-btn" onclick="startDemo()">
+      ✨ မြန်မာအသံနဲ့ ပြောင်းမယ်
+    </button>
+
+    <div id="message"></div>
+
+    <p class="note">
+      လက်ရှိ Website သည် ပထမဆုံး UI Version ဖြစ်သည်။
+      Video Processing Engine မချိတ်ဆက်ရသေးပါ။
+      ကိုယ်ပိုင် Video သို့မဟုတ် အသုံးပြုခွင့်ရှိသော Video များကိုသာ အသုံးပြုပါ။
+    </p>
+  </div>
+</section>
+
+<section class="features container" id="features">
+  <h2 class="section-title">AI Features</h2>
+
+  <div class="grid">
+
+    <div class="feature">
+      <div class="icon">🌐</div>
+      <h3>ဘာသာစကား နားလည်ခြင်း</h3>
+      <p>Video ထဲက နိုင်ငံခြားစကားကို စာသားအဖြစ် ပြောင်းဖို့ ရည်ရွယ်ထားပါတယ်။</p>
+    </div>
+
+    <div class="feature">
+      <div class="icon">🇲🇲</div>
+      <h3>မြန်မာလို Recap</h3>
+      <p>Video ရဲ့ အကြောင်းအရာကို မြန်မာလို ပြန်လည်ဖော်ပြပေးနိုင်မယ့် Feature။</p>
+    </div>
+
+    <div class="feature">
+      <div class="icon">🗣️</div>
+      <h3>AI Burmese Voice</h3>
+      <p>မြန်မာလို နားထောင်နိုင်မယ့် AI အသံထုတ်လုပ်မှု Feature။</p>
+    </div>
+
+    <div class="feature">
+      <div class="icon">🎞️</div>
+      <h3>Video Output</h3>
+      <p>မြန်မာအသံနဲ့ Video ပြန်ထုတ်ပြီး ကြည့်ရှုနိုင်၊ Download လုပ်နိုင်ဖို့။</p>
+    </div>
+
+  </div>
+</section>
+
+<footer>
+  © 2026 Do Do Video Ai — AI Video Recap & Burmese Dubbing Platform
+</footer>
+
+<script>
+function startDemo() {
+  const link = document.getElementById("videoLink").value.trim();
+  const message = document.getElementById("message");
+
+  message.style.display = "block";
+
+  if (!link) {
+    message.innerText = "Video Link အရင်ထည့်ပေးပါ။";
+    return;
+  }
+
+  if (!link.startsWith("http")) {
+    message.innerText = "မှန်ကန်တဲ့ Video Link ထည့်ပေးပါ။";
+    return;
+  }
+
+  message.innerText =
+    "Link လက်ခံရရှိပါပြီ။ Video Processing Engine ကို နောက်အဆင့်မှာ ချိတ်ဆက်ပေးမယ်။ လက်ရှိမှာ Video ကို တကယ်ပြောင်းပေးနိုင်တဲ့ Backend မတပ်ရသေးပါ။";
+}
+</script>
+
+</body>
+</html>
